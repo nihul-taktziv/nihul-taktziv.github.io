@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="ניהול פיננסי: מסך הבית של האפליקציה, עם כמה נשאר להוציא ולאן הכסף הולך">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nihul-taktziv.github.io/og.jpg">
-<meta name="theme-color" content="#4450C2">
+<meta name="theme-color" content="#1D39E0">
 <link rel="icon" type="image/png" href="https://nihul-taktziv.github.io/maatafot/icon-192.png">
 <link rel="apple-touch-icon" href="https://nihul-taktziv.github.io/maatafot/icon-180.png">
 <style>
@@ -28,14 +28,14 @@
 @font-face{font-family:'Rubik';font-style:normal;font-weight:300 900;font-display:swap;src:url(fonts/rubik-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
   --ink:#1C1F33; --ink-2:#5B5F78; --line:#E2E4EE; --paper:#F4F5F9; --surface:#fff;
-  --seal:#4A55C9; --seal-strong:#4A55C9; --seal-soft:#E4E7FA; --hero-a:#4450C2; --hero-b:#6F79E2;
+  --seal:#2242FB; --seal-strong:#2242FB; --seal-soft:#E4E9FF; --hero-a:#1D39E0; --hero-b:#3A5AFA;
   --ok:#187A50; --ok-soft:#E3F4EC; --amber:#946010; --amber-soft:#FBF0DD;
   --shadow:0 1px 2px rgba(20,24,60,.05),0 8px 24px rgba(20,24,60,.07);
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --ink:#ECEEF8; --ink-2:#A6AAC4; --line:#2A2E47; --paper:#0E1020; --surface:#171A2E;
-    --seal:#8F98F5; --seal-strong:#5560D6; --seal-soft:#23285A; --ok:#5FD3A0; --ok-soft:#173828; --amber:#E2B15A; --amber-soft:#3A2E17;
+    --ink:#ECEEF8; --ink-2:#A6AAC4; --line:#242C46; --paper:#0A0F1F; --surface:#141B30;
+    --seal:#7D93FF; --seal-strong:#2F4CE8; --seal-soft:#1B2660; --ok:#5FD3A0; --ok-soft:#173828; --amber:#E2B15A; --amber-soft:#3A2E17;
     --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
   }
 }
@@ -47,12 +47,12 @@ a{color:inherit}
 .wrap{max-width:760px;margin:0 auto;padding:0 16px}
 
 /* hero */
-.hero{color:#fff;background:linear-gradient(160deg,var(--hero-a) 0%,#5560D6 52%,var(--hero-b) 100%);position:relative;overflow:hidden;padding:44px 0 92px}
+.hero{color:#fff;background:linear-gradient(160deg,var(--hero-a) 0%,#2F4CE8 52%,var(--hero-b) 100%);position:relative;overflow:hidden;padding:44px 0 92px}
 .hero::before{content:"";position:absolute;width:460px;height:460px;border-radius:50%;border:60px solid rgba(255,255,255,.07);left:-220px;bottom:-260px}
 .hero::after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;border:32px solid rgba(255,255,255,.06);right:-90px;top:-90px}
 .hero .wrap{position:relative;z-index:1}
-.logo{width:76px;height:76px;border-radius:22px;background:rgba(255,255,255,.14);display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.18)}
-.logo svg{width:60px;height:60px}
+.logo{width:76px;height:76px;border-radius:22px;background:#FFFFFF;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.logo svg{width:62px;height:62px}
 .kick{margin-top:22px;font-weight:600;opacity:.9}
 .hero h1{font-size:clamp(32px,7vw,46px);margin:4px 0 12px;color:#fff}
 .hero p{margin:0;max-width:34em;font-size:18px;opacity:.95}
@@ -158,13 +158,13 @@ footer .reset{background:none;border:0;color:var(--ink-2);font:14px "Assistant",
 @media (min-width:720px){ .shot-row{justify-content:center;overflow:visible} }
 
 /* welcome screen */
-.welcome{min-height:100vh;min-height:100svh;color:#fff;background:linear-gradient(165deg,var(--hero-a) 0%,#5560D6 50%,var(--hero-b) 100%);position:relative;overflow:hidden;overflow:clip;display:flex;flex-direction:column}
+.welcome{min-height:100vh;min-height:100svh;color:#fff;background:linear-gradient(165deg,var(--hero-a) 0%,#2F4CE8 50%,var(--hero-b) 100%);position:relative;overflow:hidden;overflow:clip;display:flex;flex-direction:column}
 .welcome::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;border:70px solid rgba(255,255,255,.06);left:-260px;top:38%}
 .welcome::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;border:34px solid rgba(255,255,255,.07);right:-110px;top:-80px}
 .w-in{position:relative;z-index:1;padding-top:26px;padding-bottom:28px;display:flex;flex-direction:column;flex:1}
 .w-brand{display:flex;align-items:center;gap:10px;font-family:"Rubik","Assistant",sans-serif;font-weight:700;font-size:19px}
 .w-brand .logo{width:46px;height:46px;border-radius:14px;box-shadow:0 8px 20px rgba(0,0,0,.18)}
-.w-brand .logo svg{width:36px;height:36px}
+.w-brand .logo svg{width:38px;height:38px}
 .welcome h1{font-size:clamp(34px,9vw,52px);margin:22px 0 10px;color:#fff;line-height:1.12}
 .welcome h1 em{font-style:normal;color:#FCE8AC}
 .w-lead{margin:0;font-size:18px;opacity:.95;max-width:30em}
@@ -277,7 +277,7 @@ if(h==="#join"||h==="#code"||(h&&h!=="#welcome"&&!a))document.documentElement.cl
 <body>
 <section class="welcome" id="welcome" aria-label="ברוכים הבאים">
   <div class="wrap w-in">
-    <div class="w-brand"><div class="logo" aria-hidden="true"><svg viewBox="212 212 600 600" aria-hidden="true"><defs><linearGradient id="wlg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE6A6"/><stop offset="1" stop-color="#D9A93F"/></linearGradient><linearGradient id="wlgh" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#E0B24A"/><stop offset="1" stop-color="#FCE8AC"/></linearGradient></defs><path d="M 690 300 A 282 282 0 1 0 794 512" fill="none" stroke="url(#wlgh)" stroke-width="30" stroke-linecap="round"/><rect x="352" y="520" width="78" height="170" rx="14" fill="url(#wlg)"/><rect x="456" y="440" width="78" height="250" rx="14" fill="url(#wlg)"/><rect x="560" y="350" width="78" height="340" rx="14" fill="url(#wlg)"/><path d="M 300 470 C 420 440 560 380 690 262" fill="none" stroke="url(#wlgh)" stroke-width="30" stroke-linecap="round"/><path d="M 610 250 L 724 230 L 700 344 Z" fill="#FCE8AC" stroke="#FCE8AC" stroke-width="14" stroke-linejoin="round"/><circle cx="676" cy="652" r="104" fill="url(#wlg)" stroke="#5A63CF" stroke-width="12"/><g fill="none" stroke="#3A44A8" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"><path d="M 628 702 L 628 604 L 676 604 Q 700 604 700 628 L 700 668"/><path d="M 724 602 L 724 700 L 676 700 Q 652 700 652 676 L 652 636"/></g></svg></div>ניהול פיננסי</div>
+    <div class="w-brand"><div class="logo" aria-hidden="true"><svg viewBox="11 8 98 98" aria-hidden="true"><defs><clipPath id="LGcw"><rect x="0" y="0" width="120" height="48"/></clipPath></defs> <rect x="15" y="40" width="86" height="62" rx="12" fill="#2242FB"/> <rect x="15" y="40" width="86" height="13" rx="10" fill="#5C76FB"/> <rect x="20" y="43.5" width="76" height="6" rx="3" fill="#121C66"/> <g clip-path="url(#LGcw)"> <g transform="translate(0 4) rotate(-13 44 34)"><rect x="23" y="15" width="42" height="40" rx="8.5" fill="#2BE6BD"/><path d="M44 24.5v19M34.5 34h19" stroke="#0B1230" stroke-width="7" stroke-linecap="round"/></g> <g transform="translate(0 4) rotate(15 80 36)"><rect x="59" y="17" width="42" height="40" rx="8.5" fill="#FDC41E"/><path d="M70 34h20" stroke="#0B1230" stroke-width="7" stroke-linecap="round"/></g> </g> <rect x="15" y="48" width="86" height="5" fill="#5C76FB"/> <path d="M37 93V61.3H62V80M72.4 57.3V79.5Q72.4 88.7 63.2 88.7H50.6V67.5" fill="none" stroke="#FFFFFF" stroke-width="8.4"/> <rect x="81" y="64" width="25" height="19" rx="9.5" fill="#0B1230"/> <circle cx="91" cy="73.5" r="4.2" fill="#FFFFFF"/></svg></div>ניהול פיננסי</div>
     <h1>הכסף שלכם,<br><em>סוף סוף בשליטה</em></h1>
     <p class="w-lead">מבינים לאן הולך הכסף, בונים תקציב שמחזיק, וחוסכים למטרות. הכול מהטלפון, והנתונים נשארים אצלכם.</p>
     <p class="w-byline">מאת <strong>בנימין אמבאו</strong> | יועץ לליווי כלכלי<span>למשפחות, לבני זוג ולכל אדם שרוצה להתנהל נכון עם הכסף</span></p>
@@ -353,7 +353,7 @@ if(h==="#join"||h==="#code"||(h&&h!=="#welcome"&&!a))document.documentElement.cl
 </section>
 <header class="hero">
   <div class="wrap">
-    <div class="logo" aria-hidden="true"><svg viewBox="212 212 600 600" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE6A6"/><stop offset="1" stop-color="#D9A93F"/></linearGradient><linearGradient id="lgh" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#E0B24A"/><stop offset="1" stop-color="#FCE8AC"/></linearGradient></defs><path d="M 690 300 A 282 282 0 1 0 794 512" fill="none" stroke="url(#lgh)" stroke-width="30" stroke-linecap="round"/><rect x="352" y="520" width="78" height="170" rx="14" fill="url(#lg)"/><rect x="456" y="440" width="78" height="250" rx="14" fill="url(#lg)"/><rect x="560" y="350" width="78" height="340" rx="14" fill="url(#lg)"/><path d="M 300 470 C 420 440 560 380 690 262" fill="none" stroke="url(#lgh)" stroke-width="30" stroke-linecap="round"/><path d="M 610 250 L 724 230 L 700 344 Z" fill="#FCE8AC" stroke="#FCE8AC" stroke-width="14" stroke-linejoin="round"/><circle cx="676" cy="652" r="104" fill="url(#lg)" stroke="#5A63CF" stroke-width="12"/><g fill="none" stroke="#3A44A8" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"><path d="M 628 702 L 628 604 L 676 604 Q 700 604 700 628 L 700 668"/><path d="M 724 602 L 724 700 L 676 700 Q 652 700 652 676 L 652 636"/></g></svg></div>
+    <div class="logo" aria-hidden="true"><svg viewBox="11 8 98 98" aria-hidden="true"><defs><clipPath id="LGch"><rect x="0" y="0" width="120" height="48"/></clipPath></defs> <rect x="15" y="40" width="86" height="62" rx="12" fill="#2242FB"/> <rect x="15" y="40" width="86" height="13" rx="10" fill="#5C76FB"/> <rect x="20" y="43.5" width="76" height="6" rx="3" fill="#121C66"/> <g clip-path="url(#LGch)"> <g transform="translate(0 4) rotate(-13 44 34)"><rect x="23" y="15" width="42" height="40" rx="8.5" fill="#2BE6BD"/><path d="M44 24.5v19M34.5 34h19" stroke="#0B1230" stroke-width="7" stroke-linecap="round"/></g> <g transform="translate(0 4) rotate(15 80 36)"><rect x="59" y="17" width="42" height="40" rx="8.5" fill="#FDC41E"/><path d="M70 34h20" stroke="#0B1230" stroke-width="7" stroke-linecap="round"/></g> </g> <rect x="15" y="48" width="86" height="5" fill="#5C76FB"/> <path d="M37 93V61.3H62V80M72.4 57.3V79.5Q72.4 88.7 63.2 88.7H50.6V67.5" fill="none" stroke="#FFFFFF" stroke-width="8.4"/> <rect x="81" y="64" width="25" height="19" rx="9.5" fill="#0B1230"/> <circle cx="91" cy="73.5" r="4.2" fill="#FFFFFF"/></svg></div>
     <div class="kick">ניהול פיננסי</div>
     <h1>מתחילים לנהל את הכסף</h1>
     <p>חמישה שלבים, לפי הסדר: מבינים כמה נכנס ולאן זה הולך, בונים תקציב שמחזיק, ומנהלים אותו באפליקציה בכל יום.</p>
